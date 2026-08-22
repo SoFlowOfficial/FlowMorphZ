@@ -1,0 +1,22 @@
+name: Feature request
+description: Suggest an improvement for FlowMorphZ
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What workflow problem would this solve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed behavior
+    validations:
+      required: true
+  - type: input
+    id: daw
+    attributes:
+      label: DAW or host where this matters
+

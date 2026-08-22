@@ -1,0 +1,18 @@
+# FlowMorphZ is a download/documentation repository, not a source repository.
+*.exe
+*.dll
+*.vst3
+*.lib
+*.pdb
+*.cpp
+*.c
+*.h
+*.hpp
+*.py
+*.onnx
+*.pth
+*.index
+*.wav
+*.flac
+*.zip
+

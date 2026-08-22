@@ -1,0 +1,56 @@
+name: Bug report
+description: Report a reproducible FlowMorphZ problem
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: "Please remove private paths, copyrighted audio, and model files before posting."
+  - type: input
+    id: version
+    attributes:
+      label: FlowMorphZ version
+      placeholder: "2.0.0"
+    validations:
+      required: true
+  - type: input
+    id: daw
+    attributes:
+      label: DAW and version
+      placeholder: "Flow Studio 2.2 / FL Studio 2025 / REAPER 7"
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: Windows, CPU and GPU
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Reproduction steps
+      description: List the exact actions that cause the problem.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected result
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual result and exact error text
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: I tested without an `.index` file.
+        - label: I confirmed this is an RVC inference `.pth`.
+        - label: I removed private or copyrighted files from this report.
+
